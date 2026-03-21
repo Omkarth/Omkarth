@@ -9,9 +9,9 @@
 <br/>
 
 <!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omkar-thombre)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omkar-thombre-7a90a6262)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:unientreeomkar@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=0a0a0f)](https://omkarthombre007.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=0a0a0f)](https://Omkarth.github.io)
 
 </div>
 
@@ -35,7 +35,7 @@ current_role: Teaching Assistant — Security Operations & Incident Response (IN
 interests: [Cybersecurity, Full-Stack Development, IoT, Data Science]
 ```
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=omkarthombre007&show_icons=true&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&icon_color=7c4dff&text_color=e8e8f0&ring_color=00e5ff" width="420" />
+<img align="right" src="https://github-readme-stats.vercel.app/api?username=Omkarth&show_icons=true&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&icon_color=7c4dff&text_color=e8e8f0&ring_color=00e5ff" width="420" />
 
 - 🔭 Currently working on **Secure Open Chat Protocol (SOCP)**
 - 🎓 TA for **Security Ops & Incident Response** at Adelaide Uni
@@ -131,14 +131,14 @@ Ration distribution system boosting efficiency by **50%**
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=omkarthombre007&theme=radical&hide_border=true&background=0a0a0f&ring=00e5ff&fire=ff4081&currStreakLabel=00e5ff&sideLabels=e8e8f0&dates=8888a0" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkarthombre007&layout=compact&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&text_color=e8e8f0" width="41%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Omkarth&theme=radical&hide_border=true&background=0a0a0f&ring=00e5ff&fire=ff4081&currStreakLabel=00e5ff&sideLabels=e8e8f0&dates=8888a0" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omkarth&layout=compact&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&text_color=e8e8f0" width="41%" />
 </div>
 
 <br/>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omkarthombre007&theme=react-dark&hide_border=true&bg_color=0a0a0f&color=00e5ff&line=7c4dff&point=ff4081&area=true&area_color=7c4dff" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omkarth&theme=react-dark&hide_border=true&bg_color=0a0a0f&color=00e5ff&line=7c4dff&point=ff4081&area=true&area_color=7c4dff" width="95%" />
 </div>
 
 ---
@@ -147,10 +147,10 @@ Ration distribution system boosting efficiency by **50%**
 
 ### 🤝 Let's Connect & Build Something Great
 
-<a href="https://omkarthombre007.github.io">
+<a href="https://Omkarth.github.io">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:7c4dff,100:ff4081&height=100&section=footer" width="100%" />
 </a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=omkarthombre007&color=00e5ff&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=Omkarth&color=00e5ff&style=flat-square&label=Profile+Views)
 
 </div>
