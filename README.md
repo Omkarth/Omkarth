@@ -128,6 +128,29 @@ Ration distribution system boosting efficiency by **50%**
 
 ---
 
+## 📜 Certifications
+
+| Credential | Issuer | Date |
+|:-----------|:-------|:-----|
+| 🔐 Secure Coding | RangeForce | Sep 2025 |
+| 🤖 Introduction to Generative AI | Google | Oct 2023 |
+| ☁️ Cloud Computing Foundations: Data, ML & AI | Google | Oct 2023 |
+| ☁️ Foundational Data, ML & AI Tasks in GCP | Google | Oct 2023 |
+| 🔒 Build & Secure Networks in Google Cloud | Google | Oct 2023 |
+| ☁️ Foundational Infrastructure Tasks in GCP | Google | Oct 2023 |
+| 🌐 Cloud Computing Foundations: Networking | Google | Oct 2023 |
+| ☁️ Cloud Computing Foundations: Infrastructure | Google | Oct 2023 |
+| ☁️ Cloud Computing Fundamentals | Google | Oct 2023 |
+| ☁️ Create & Manage Cloud Resources | Google | Oct 2023 |
+| 🤖 Level 3: GenAI | Google | Sep 2023 |
+| 👨‍💻 Developer Student Club | GDSC | Sep 2023 |
+| 🐍 Google for Education — Python | HCL GUVI | Sep 2023 |
+| 🔒 Google Certifications — Cybersecurity | HCL GUVI | Aug 2023 |
+| 📋 ISO 9001 Lead Implementer | HCL GUVI | Aug 2023 |
+| 📊 Flutura — Data Science | Academor | Sep 2023 |
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
