@@ -1,179 +1,211 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:7c4dff,100:ff4081&height=220&section=header&text=Omkar%20Thombre&fontColor=ffffff&fontSize=50&fontAlignY=35&desc=Computer%20Science%20%7C%20Security%20%7C%20Full-Stack&descSize=18&descAlignY=55&animation=fadeIn" width="100%" />
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00e5ff,50:7c4dff,100:ff4081&height=280&section=header&text=Omkar%20Thombre&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=%E2%9A%A1%20Full-Stack%20Developer%20%7C%20Security%20Engineer%20%7C%20IoT%20Innovator%20%E2%9A%A1&descSize=16&descAlignY=62&animation=twinkling" width="100%" />
 
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&random=false&width=600&lines=Master's+Student+%40+Adelaide+University;Teaching+Assistant+%E2%80%94+Security+Ops;Full-Stack+Developer+%7C+IoT+Engineer;Building+secure+%26+intelligent+systems" alt="Typing SVG" /></a>
+<!-- Animated Typing -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&multiline=true&random=false&width=700&height=80&lines=%F0%9F%8E%93+Master's+%40+Adelaide+University;%F0%9F%94%90+TA+%E2%80%94+Security+Operations+%26+Incident+Response;%F0%9F%92%BB+Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" /></a>
 
 <br/>
 
 <!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omkar-thombre-7a90a6262)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:unientreeomkar@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=0a0a0f)](https://omkar-portfolio-alpha.vercel.app/)
+<a href="https://omkar-portfolio-alpha.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-00e5ff?style=for-the-badge&logoColor=0a0a0f" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/omkar-thombre-7a90a6262/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+<a href="mailto:unientreeomkar@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
+<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/><br/>
+
+<!-- Profile Views + Followers -->
+<img src="https://komarev.com/ghpvc/?username=Omkarth&color=00e5ff&style=flat-square&label=Profile+Views" />
+&nbsp;&nbsp;
+<img src="https://img.shields.io/github/followers/Omkarth?label=Followers&style=flat-square&color=7c4dff&labelColor=1a1a2e" />
 
 </div>
 
----
+<br/>
 
-## 🧑‍💻 About Me
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> &nbsp;About Me
+
+<img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="380" />
 
 ```yaml
 name: Omkar Thombre
 location: Adelaide, Australia
 education:
-  - degree: Master of Computer Science
-    university: Adelaide University
-    cgpa: 6.667 / 7.0
-    status: In Progress (2025 - Present)
-  - degree: B.E. Computer Engineering
-    university: University of Mumbai
-    cgpa: 7.75 / 10
-    status: Completed (2025)
-current_role: Teaching Assistant — Security Operations & Incident Response (INFO 2042)
-interests: [Cybersecurity, Full-Stack Development, IoT, Data Science]
+  masters: Computer Science @ Adelaide University (6.67/7.0)
+  bachelors: Computer Engineering @ University of Mumbai (7.75/10)
+role: Teaching Assistant - Security Ops & Incident Response
+interests:
+  - Cybersecurity & Cryptography
+  - Full-Stack Development
+  - IoT & Cloud Architecture  
+  - Machine Learning & Computer Vision
+currently_building: Secure Open Chat Protocol (SOCP)
+fun_fact: Reduced processing time by 80% in my CV project
 ```
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=Omkarth&show_icons=true&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&icon_color=7c4dff&text_color=e8e8f0&ring_color=00e5ff" width="420" />
+<br/>
 
-- 🔭 Currently working on **Secure Open Chat Protocol (SOCP)**
-- 🎓 TA for **Security Ops & Incident Response** at Adelaide Uni
-- 🌱 Deepening expertise in **cryptography & network security**
+- 🔭 Currently working on **Secure Open Chat Protocol** with RSA-4096 encryption
+- 🎓 Teaching **Security Ops & Incident Response** at Adelaide University
+- 🌱 Deepening expertise in **cryptography, cloud security & React**
 - 💬 Ask me about **React, Node.js, Python, IoT, Cybersecurity**
-- 📫 Reach me at **unientreeomkar@gmail.com**
-- ⚡ Fun fact: I reduced processing time by **80%** in my computer vision project
+- ⚡ Fun fact: My IoT system reduced delivery delays by **50%**
 
 <br clear="right"/>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🔐 Secure Open Chat Protocol
-WebSocket-based encrypted messaging with **RSA-4096** & asyncio
-  
-`Python` `WebSockets` `asyncio` `RSA-4096` `JSON`
+<img src="https://img.shields.io/badge/Status-Active-00e5ff?style=flat-square" />
+
+> WebSocket-based encrypted messaging with **RSA-4096**, asyncio & canonical JSON serialization
+
+`Python` `WebSockets` `asyncio` `RSA-4096`
+
+<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📦 IoT Smart Logistics
-Real-time tracking system reducing delivery delays by **40-50%**
+<img src="https://img.shields.io/badge/Impact-50%25_Less_Delays-7c4dff?style=flat-square" />
 
-`IoT` `Python` `MQTT` `AWS` `Cloud Computing`
+> Real-time tracking & automated route planning reducing delivery delays by **40-50%**
+
+`IoT` `Python` `MQTT` `AWS` `Cloud`
+
+<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎯 Human Action Detection
-**95% accuracy** real-time detection in video via MATLAB & ML
+<img src="https://img.shields.io/badge/Accuracy-95%25-ff4081?style=flat-square" />
 
-`MATLAB` `OpenCV` `Neural Networks` `Computer Vision`
+> Real-time human action & object detection in video with **95% accuracy** & 80% faster processing
+
+`MATLAB` `OpenCV` `Neural Networks` `CV`
+
+<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📋 Virtual Queuing System
-Ration distribution system boosting efficiency by **50%**
+<img src="https://img.shields.io/badge/Efficiency-Up_50%25-ffc107?style=flat-square" />
 
-`Python` `JavaScript` `MySQL` `Mobile Dev`
+> Smart ration distribution with automated scheduling, boosting efficiency by **50%**
+
+`Python` `JavaScript` `MySQL` `Mobile`
+
+<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
 </table>
 
----
+</div>
 
-## 🛠️ Tech Stack
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+
+## 🛠️ Languages & Tools
 
 <div align="center">
 
-#### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=fff)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=fff)
+### 💻 Languages
+<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c,html,css,sass&theme=dark" />
 
-#### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=fff)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff)
-![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=fff)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=000)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff)
+### ⚙️ Frameworks & Libraries  
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,bootstrap,firebase,mongodb&theme=dark" />
 
-#### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=fff)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=fff)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=fff)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=fff)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=fff)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=fff)
+### 🔧 Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify,aws,linux,docker&theme=dark" />
+
+### 🗄️ Databases
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 ## 📜 Certifications
 
-| Credential | Issuer | Date |
-|:-----------|:-------|:-----|
-| 🔐 Secure Coding | RangeForce | Sep 2025 |
-| 🤖 Introduction to Generative AI | Google | Oct 2023 |
-| ☁️ Cloud Computing Foundations: Data, ML & AI | Google | Oct 2023 |
-| ☁️ Foundational Data, ML & AI Tasks in GCP | Google | Oct 2023 |
-| 🔒 Build & Secure Networks in Google Cloud | Google | Oct 2023 |
-| ☁️ Foundational Infrastructure Tasks in GCP | Google | Oct 2023 |
-| 🌐 Cloud Computing Foundations: Networking | Google | Oct 2023 |
-| ☁️ Cloud Computing Foundations: Infrastructure | Google | Oct 2023 |
-| ☁️ Cloud Computing Fundamentals | Google | Oct 2023 |
-| ☁️ Create & Manage Cloud Resources | Google | Oct 2023 |
-| 🤖 Level 3: GenAI | Google | Sep 2023 |
-| 👨‍💻 Developer Student Club | GDSC | Sep 2023 |
-| 🐍 Google for Education — Python | HCL GUVI | Sep 2023 |
-| 🔒 Google Certifications — Cybersecurity | HCL GUVI | Aug 2023 |
-| 📋 ISO 9001 Lead Implementer | HCL GUVI | Aug 2023 |
-| 📊 Flutura — Data Science | Academor | Sep 2023 |
+<div align="center">
 
----
+| 🏆 | Certification | Issuer | Date |
+|:--:|:-------------|:------:|:----:|
+| 🔐 | **Secure Coding** | RangeForce | Sep 2025 |
+| 🤖 | **Introduction to Generative AI** | Google | Oct 2023 |
+| ☁️ | **Cloud Computing: Data, ML & AI** | Google | Oct 2023 |
+| 🔒 | **Build & Secure Networks in GCP** | Google | Oct 2023 |
+| 🌐 | **Cloud Computing: Networking** | Google | Oct 2023 |
+| ☁️ | **Cloud Infrastructure** | Google | Oct 2023 |
+| ☁️ | **Cloud Computing Fundamentals** | Google | Oct 2023 |
+| ☁️ | **Create & Manage Cloud Resources** | Google | Oct 2023 |
+| 🤖 | **Level 3: GenAI** | Google | Sep 2023 |
+| 👨‍💻 | **Developer Student Club** | GDSC | Sep 2023 |
+| 🐍 | **Google Education — Python** | HCL GUVI | Sep 2023 |
+| 🔒 | **Cybersecurity Certification** | HCL GUVI | Aug 2023 |
+| 📋 | **ISO 9001 Lead Implementer** | HCL GUVI | Aug 2023 |
+| 📊 | **Data Science — Flutura** | Academor | Sep 2023 |
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Omkarth&theme=radical&hide_border=true&background=0a0a0f&ring=00e5ff&fire=ff4081&currStreakLabel=00e5ff&sideLabels=e8e8f0&dates=8888a0" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omkarth&layout=compact&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&text_color=e8e8f0" width="41%" />
+
+<!-- GitHub Stats + Top Languages -->
+<img src="https://github-readme-stats.vercel.app/api?username=Omkarth&show_icons=true&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&icon_color=7c4dff&text_color=e8e8f0&ring_color=00e5ff&count_private=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omkarth&layout=compact&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=00e5ff&text_color=e8e8f0&langs_count=8" width="41%" />
+
+<br/><br/>
+
+<!-- Streak Stats -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Omkarth&theme=radical&hide_border=true&background=0a0a0f&ring=00e5ff&fire=ff4081&currStreakLabel=00e5ff&sideLabels=e8e8f0&dates=8888a0&currStreakNum=e8e8f0&sideNums=7c4dff" width="60%" />
+
+<br/><br/>
+
+<!-- Contribution Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omkarth&theme=react-dark&hide_border=true&bg_color=0a0a0f&color=00e5ff&line=7c4dff&point=ff4081&area=true&area_color=7c4dff" width="95%" />
+
+<br/><br/>
+
+<!-- Trophy -->
+<img src="https://github-profile-trophy.vercel.app/?username=Omkarth&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10" width="90%" />
+
 </div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+
+<div align="center">
+
+### 🤝 Let's Build Something Great Together
 
 <br/>
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omkarth&theme=react-dark&hide_border=true&bg_color=0a0a0f&color=00e5ff&line=7c4dff&point=ff4081&area=true&area_color=7c4dff" width="95%" />
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect & Build Something Great
-
 <a href="https://omkar-portfolio-alpha.vercel.app/">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:7c4dff,100:ff4081&height=100&section=footer" width="100%" />
+  <img src="https://img.shields.io/badge/%F0%9F%8C%90_Check_Out_My_3D_Anti--Gravity_Portfolio-00e5ff?style=for-the-badge&logoColor=0a0a0f" />
 </a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Omkarth&color=00e5ff&style=flat-square&label=Profile+Views)
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:7c4dff,100:ff4081&height=120&section=footer&animation=twinkling" width="100%" />
 
 </div>
