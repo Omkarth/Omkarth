@@ -11,7 +11,7 @@
 <!-- Social Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omkar-thombre-7a90a6262)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:unientreeomkar@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=0a0a0f)](https://omkarth.github.io/omkarthombre007.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=0a0a0f)](https://omkar-portfolio-alpha.vercel.app/)
 
 </div>
 
@@ -170,7 +170,7 @@ Ration distribution system boosting efficiency by **50%**
 
 ### 🤝 Let's Connect & Build Something Great
 
-<a href="https://omkarth.github.io/omkarthombre007.github.io/">
+<a href="https://omkar-portfolio-alpha.vercel.app/">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:7c4dff,100:ff4081&height=100&section=footer" width="100%" />
 </a>
 
