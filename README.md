@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00e5ff,50:7c4dff,100:ff4081&height=280&section=header&text=Omkar%20Thombre&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=%E2%9A%A1%20Full-Stack%20Developer%20%7C%20Security%20Engineer%20%7C%20IoT%20Innovator%20%E2%9A%A1&descSize=16&descAlignY=62&animation=twinkling" width="100%" />
 
 <!-- Animated Typing -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&multiline=true&random=false&width=700&height=80&lines=%F0%9F%8E%93+Master's+%40+Adelaide+University;%F0%9F%94%90+TA+%E2%80%94+Security+Operations+%26+Incident+Response;%F0%9F%92%BB+Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&random=false&width=700&height=45&lines=%F0%9F%8E%93+Master's+%40+Adelaide+University;%F0%9F%94%90+TA+%E2%80%94+Security+Operations+%26+Incident+Response;%F0%9F%92%BB+Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" /></a>
 
 <br/>
 
