@@ -49,6 +49,7 @@ fun_fact: Reduced processing time by 80% in my CV project
 
 <br/>
 
+- 🧠 Built **CyberLLM** — a 350M-parameter security LLM from scratch, pretrained on 5B tokens
 - 🔭 Currently working on **Secure Open Chat Protocol** with RSA-4096 encryption
 - 🎓 Teaching **Security Ops & Incident Response** at Adelaide University
 - 🌱 Deepening expertise in **cryptography, cloud security & React**
@@ -65,6 +66,20 @@ fun_fact: Reduced processing time by 80% in my CV project
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🧠 CyberLLM — Security LLM From Scratch
+<img src="https://img.shields.io/badge/350M_Parameters-00e5ff?style=flat-square" /> <img src="https://img.shields.io/badge/5B_Training_Tokens-7c4dff?style=flat-square" />
+
+> A **350M-parameter cybersecurity LLM built entirely from scratch** — custom tokenizer, transformer architecture, pretrained on **5B tokens** of security data
+
+`Python` `PyTorch` `Transformers` `Deep Learning` `NLP`
+
+<a href="https://github.com/Omkarth/CyberLLM"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔐 Secure Open Chat Protocol
@@ -74,7 +89,7 @@ fun_fact: Reduced processing time by 80% in my CV project
 
 `Python` `WebSockets` `asyncio` `RSA-4096`
 
-<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Omkarth/socp-chat"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -82,7 +97,7 @@ fun_fact: Reduced processing time by 80% in my CV project
 ### 📦 IoT Smart Logistics
 <img src="https://img.shields.io/badge/Impact-50%25_Less_Delays-7c4dff?style=flat-square" />
 
-> Real-time tracking & automated route planning reducing delivery delays by **40-50%**
+> Real-time tracking & automated route planning reducing delivery delays by **up to 50%**
 
 `IoT` `Python` `MQTT` `AWS` `Cloud`
 
@@ -130,7 +145,7 @@ fun_fact: Reduced processing time by 80% in my CV project
 <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c,html,css,sass&theme=dark" />
 
 ### ⚙️ Frameworks & Libraries  
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,bootstrap,firebase,mongodb&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,bootstrap,firebase,pytorch&theme=dark" />
 
 ### 🔧 Tools & Platforms
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify,aws,linux,docker&theme=dark" />
@@ -149,9 +164,19 @@ fun_fact: Reduced processing time by 80% in my CV project
 | 🏆 | Certification | Issuer | Date |
 |:--:|:-------------|:------:|:----:|
 | 🔐 | **Secure Coding** | RangeForce | Sep 2025 |
-| 🤖 | **Introduction to Generative AI** | Google | Oct 2023 |
-| ☁️ | **Cloud Computing: Data, ML & AI** | Google | Oct 2023 |
 | 🔒 | **Build & Secure Networks in GCP** | Google | Oct 2023 |
+| 🤖 | **Introduction to Generative AI** | Google | Oct 2023 |
+| 🔒 | **Cybersecurity Certification** | HCL GUVI | Aug 2023 |
+| 📋 | **ISO 9001 Lead Implementer** | HCL GUVI | Aug 2023 |
+
+<details>
+<summary><b>📂 View all certifications</b></summary>
+
+<br/>
+
+| 🏆 | Certification | Issuer | Date |
+|:--:|:-------------|:------:|:----:|
+| ☁️ | **Cloud Computing: Data, ML & AI** | Google | Oct 2023 |
 | 🌐 | **Cloud Computing: Networking** | Google | Oct 2023 |
 | ☁️ | **Cloud Infrastructure** | Google | Oct 2023 |
 | ☁️ | **Cloud Computing Fundamentals** | Google | Oct 2023 |
@@ -159,9 +184,9 @@ fun_fact: Reduced processing time by 80% in my CV project
 | 🤖 | **Level 3: GenAI** | Google | Sep 2023 |
 | 👨‍💻 | **Developer Student Club** | GDSC | Sep 2023 |
 | 🐍 | **Google Education — Python** | HCL GUVI | Sep 2023 |
-| 🔒 | **Cybersecurity Certification** | HCL GUVI | Aug 2023 |
-| 📋 | **ISO 9001 Lead Implementer** | HCL GUVI | Aug 2023 |
 | 📊 | **Data Science — Flutura** | Academor | Sep 2023 |
+
+</details>
 
 </div>
 
@@ -178,7 +203,7 @@ fun_fact: Reduced processing time by 80% in my CV project
 <br/><br/>
 
 <!-- Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Omkarth&theme=radical&hide_border=true&background=0a0a0f&ring=00e5ff&fire=ff4081&currStreakLabel=00e5ff&sideLabels=e8e8f0&dates=8888a0&currStreakNum=e8e8f0&sideNums=7c4dff" width="60%" />
+<img src="https://streak-stats.demolab.com/?user=Omkarth&theme=radical&hide_border=true&background=0a0a0f&ring=00e5ff&fire=ff4081&currStreakLabel=00e5ff&sideLabels=e8e8f0&dates=8888a0&currStreakNum=e8e8f0&sideNums=7c4dff" width="60%" />
 
 <br/><br/>
 
