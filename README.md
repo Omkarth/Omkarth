@@ -1,18 +1,19 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00e5ff,50:7c4dff,100:ff4081&height=280&section=header&text=Omkar%20Thombre&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=%E2%9A%A1%20Full-Stack%20Developer%20%7C%20Security%20Engineer%20%7C%20IoT%20Innovator%20%E2%9A%A1&descSize=16&descAlignY=62&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00e5ff,50:7c4dff,100:ff4081&height=280&section=header&text=Omkar%20Thombre&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=%E2%9A%A1%20Security%20Engineer%20%7C%20ML%20Engineer%20%7C%20Teaching%20Assistant%20%E2%9A%A1&descSize=16&descAlignY=62&animation=twinkling" width="100%" />
 
 <!-- Animated Typing -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&random=false&width=700&height=45&lines=%F0%9F%8E%93+Master's+%40+Adelaide+University;%F0%9F%94%90+TA+%E2%80%94+Security+Operations+%26+Incident+Response;%F0%9F%92%BB+Building+Secure+%26+Intelligent+Systems" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&random=false&width=760&height=45&lines=%F0%9F%A7%A0+Pretrained+a+1.13B+security+LLM+from+scratch;%F0%9F%8E%93+Master's+in+Cybersecurity+%26+AI+%40+Adelaide+University;%F0%9F%94%90+TA+across+three+cybersecurity+courses;%F0%9F%95%B5%EF%B8%8F+Malware+analysis+%C2%B7+SOC+%C2%B7+Red-teaming+LLMs" alt="Typing SVG" /></a>
 
 <br/>
 
 <!-- Social Badges -->
-<a href="https://omkar-portfolio-alpha.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-00e5ff?style=for-the-badge&logoColor=0a0a0f" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/omkar-thombre-7a90a6262/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
-<a href="mailto:unientreeomkar@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
-<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.omkarthombre.com/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_omkarthombre.com-00e5ff?style=for-the-badge&logoColor=0a0a0f" /></a>&nbsp;
+<a href="https://www.omkarthombre.com/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-7c4dff?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/omkar-thombre/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+<a href="https://huggingface.co/Omk07"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>&nbsp;
+<a href="mailto:unientreeomkar@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -35,26 +36,30 @@
 name: Omkar Thombre
 location: Adelaide, Australia
 education:
-  masters: Computer Science @ Adelaide University (6.67/7.0)
+  masters: Computer Science (Cybersecurity & AI) @ Adelaide University
+           GPA 6.5/7.0 · graduating July 2027
   bachelors: Computer Engineering @ University of Mumbai (7.75/10)
-role: Teaching Assistant - Security Ops & Incident Response
-interests:
-  - Cybersecurity & Cryptography
-  - Full-Stack Development
-  - IoT & Cloud Architecture  
-  - Machine Learning & Computer Vision
-currently_building: Secure Open Chat Protocol (SOCP)
-fun_fact: Reduced processing time by 80% in my CV project
+teaching:
+  - Cyber Tools & Attacks (INFO1009)
+  - Security Foundations (INFO1016)
+  - Security Operations & Incident Response (INFO2042)
+focus:
+  - Malware analysis & reverse engineering
+  - SOC operations & incident response
+  - LLM security & red-teaming
+  - Training language models from scratch
+member: Australian Computer Society (ACS)
+open_to: Security engineering, SOC & offensive security roles
 ```
 
 <br/>
 
-- 🧠 Built **CyberLLM** — a 350M-parameter security LLM from scratch, pretrained on 5B tokens
-- 🔭 Currently working on **Secure Open Chat Protocol** with RSA-4096 encryption
-- 🎓 Teaching **Security Ops & Incident Response** at Adelaide University
-- 🌱 Deepening expertise in **cryptography, cloud security & React**
-- 💬 Ask me about **React, Node.js, Python, IoT, Cybersecurity**
-- ⚡ Fun fact: My IoT system reduced delivery delays by **50%**
+- 🧠 Pretrained **CyberLLM**, a **1.13B-parameter** security LLM, from scratch on **7B tokens**
+- 🏴 Wrote an original ransomware CTF challenge now used in **Cyber Tools & Attacks**
+- 🕵️ Found SQL injection, timing oracles and TOCTOU races auditing peer implementations of an encrypted chat protocol
+- 🎯 Building an **LLM red-teaming framework** that attacks local models
+- 🎓 Teaching malware analysis, network labs and SOC simulations at **Adelaide University**
+- 💬 Ask me about **malware analysis, SOC triage, LLM training, PyTorch, React**
 
 <br clear="right"/>
 
@@ -68,70 +73,84 @@ fun_fact: Reduced processing time by 80% in my CV project
 <tr>
 <td colspan="2" valign="top">
 
-### 🧠 CyberLLM — Security LLM From Scratch
-<img src="https://img.shields.io/badge/350M_Parameters-00e5ff?style=flat-square" /> <img src="https://img.shields.io/badge/5B_Training_Tokens-7c4dff?style=flat-square" />
+### 🧠 CyberLLM: Security-Domain Language Models Trained From Scratch
+<img src="https://img.shields.io/badge/1.13B_Parameters-00e5ff?style=flat-square" /> <img src="https://img.shields.io/badge/7B_Training_Tokens-7c4dff?style=flat-square" /> <img src="https://img.shields.io/badge/254_GPU--hours-ff4081?style=flat-square" /> <img src="https://img.shields.io/badge/Single_A40-ffc107?style=flat-square" />
 
-> A **350M-parameter cybersecurity LLM built entirely from scratch** — custom tokenizer, transformer architecture, pretrained on **5B tokens** of security data
+> A **LLaMA-3-style decoder pretrained from scratch** on 7B tokens (67% security, 23% general, 10% code), with a **custom 32K SentencePiece tokeniser** that keeps CVE and ATT&CK IDs intact. Fine-tuned on **3,750 curated cybersecurity instruction pairs**. The 350M version powers a **SOC dashboard** for alert triage, ATT&CK mapping and playbook generation.
 
-`Python` `PyTorch` `Transformers` `Deep Learning` `NLP`
+`Python` `PyTorch` `SentencePiece` `Hugging Face` `Flask` `React`
 
 <a href="https://github.com/Omkarth/CyberLLM"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://huggingface.co/Omk07/CyberLLM-1B"><img src="https://img.shields.io/badge/Model-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
+<a href="https://cyberllm-soc.vercel.app"><img src="https://img.shields.io/badge/SOC_Dashboard-00e5ff?style=for-the-badge&logo=vercel&logoColor=black" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 Secure Open Chat Protocol
-<img src="https://img.shields.io/badge/Status-Active-00e5ff?style=flat-square" />
+### 🔐 SOCP: Secure Chat Protocol & Adversarial Peer Review
+<img src="https://img.shields.io/badge/RSA--4096-00e5ff?style=flat-square" /> <img src="https://img.shields.io/badge/3_Teams_Interoperable-7c4dff?style=flat-square" />
 
-> WebSocket-based encrypted messaging with **RSA-4096**, asyncio & canonical JSON serialization
+> End-to-end encrypted WebSocket messaging with **RSA-4096** and canonical JSON signatures. Planted hidden backdoors for auditors, and audited three peer implementations using fuzzing, timing tests and MITM simulation.
 
-`Python` `WebSockets` `asyncio` `RSA-4096`
+`Python` `asyncio` `WebSockets` `Hypothesis`
 
 <a href="https://github.com/Omkarth/socp-chat"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📦 IoT Smart Logistics
-<img src="https://img.shields.io/badge/Impact-50%25_Less_Delays-7c4dff?style=flat-square" />
+### 🎯 LLM Red-Teaming Framework
+<img src="https://img.shields.io/badge/77_Passing_Tests-ff4081?style=flat-square" />
 
-> Real-time tracking & automated route planning reducing delivery delays by **up to 50%**
+> Async Python harness that attacks local LLMs with **prompt injection, jailbreaks, data extraction and hallucination** probes. **Canary tokens** in the system prompt flag any response that leaks them; an Ollama adapter tests any local model the same way.
 
-`IoT` `Python` `MQTT` `AWS` `Cloud`
+`Python` `asyncio` `Ollama` `pytest`
 
-<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Omkarth/llm-red-team"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 Human Action Detection
-<img src="https://img.shields.io/badge/Accuracy-95%25-ff4081?style=flat-square" />
+### 📦 IoT Smart Logistics
+<img src="https://img.shields.io/badge/Impact-50%25_Fewer_Delays-7c4dff?style=flat-square" />
 
-> Real-time human action & object detection in video with **95% accuracy** & 80% faster processing
+> Real-time tracking and automated route planning that cut delivery delays by **up to 50%**
 
-`MATLAB` `OpenCV` `Neural Networks` `CV`
-
-<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+`IoT` `Python` `MQTT` `AWS`
 
 </td>
 <td width="50%" valign="top">
 
-### 📋 Virtual Queuing System
-<img src="https://img.shields.io/badge/Efficiency-Up_50%25-ffc107?style=flat-square" />
+### 👁️ Human Action Detection
+<img src="https://img.shields.io/badge/Accuracy-95%25-ff4081?style=flat-square" />
 
-> Smart ration distribution with automated scheduling, boosting efficiency by **50%**
+> Real-time human action and object detection in video with **95% accuracy** and **80% faster** processing
 
-`Python` `JavaScript` `MySQL` `Mobile`
-
-<a href="https://github.com/Omkarth"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+`MATLAB` `OpenCV` `Neural Networks`
 
 </td>
 </tr>
 </table>
+
+<a href="https://www.omkarthombre.com/#projects"><img src="https://img.shields.io/badge/More_projects_on_my_portfolio-1a1a2e?style=for-the-badge&logo=googlechrome&logoColor=00e5ff" /></a>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+
+## 🎓 Teaching
+
+<div align="center">
+
+| Course | What I do | When |
+|:--|:--|:--:|
+| **Cyber Tools & Attacks** (INFO1009) | Run three weekly practicals on malware analysis and reverse engineering · tested all 29 CTF challenges before release · wrote the *Flawed Ransomware* challenge | Aug 2026 – now |
+| **Security Foundations** (INFO1016) | Run weekly VirtualBox network labs: pfSense, Kali, Ubuntu, Windows · Wireshark, tcpdump, MITM, firewalls | Aug 2026 – now |
+| **Security Operations & Incident Response** (INFO2042) | Ran SOC simulation workshops · marked the *Operation Glasshouse* tabletop exercise · built worksheets and answer keys aligned with RangeForce | Feb – Jun 2026 |
 
 </div>
 
@@ -142,27 +161,30 @@ fun_fact: Reduced processing time by 80% in my CV project
 <div align="center">
 
 ### 💻 Languages
-<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c,html,css,sass&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,bash,html,css&theme=dark" />
 
-### ⚙️ Frameworks & Libraries  
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,bootstrap,firebase,pytorch&theme=dark" />
+### 🧠 ML & Frameworks
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,flask,react,vite,nodejs,nextjs,tailwind&theme=dark" />
 
-### 🔧 Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify,aws,linux,docker&theme=dark" />
+### 🔐 Security & Infrastructure
+<img src="https://skillicons.dev/icons?i=kali,linux,ubuntu,windows,docker,gcp,aws,cloudflare&theme=dark" />
 
-### 🗄️ Databases
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
+### 🔧 Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,figma&theme=dark" />
+
+<sub>Also: Wireshark · tcpdump · pfSense · VirtualBox · MITRE ATT&CK · RangeForce · Cyberbit · Hugging Face · SentencePiece · YOLOv8 · OpenCV</sub>
 
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
-## 📜 Certifications
+## 📜 Certifications & Membership
 
 <div align="center">
 
 | 🏆 | Certification | Issuer | Date |
 |:--:|:-------------|:------:|:----:|
+| 🏛️ | **Member** | Australian Computer Society (ACS) | — |
 | 🔐 | **Secure Coding** | RangeForce | Sep 2025 |
 | 🔒 | **Build & Secure Networks in GCP** | Google | Oct 2023 |
 | 🤖 | **Introduction to Generative AI** | Google | Oct 2023 |
@@ -210,23 +232,18 @@ fun_fact: Reduced processing time by 80% in my CV project
 <!-- Contribution Graph -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Omkarth&theme=react-dark&hide_border=true&bg_color=0a0a0f&color=00e5ff&line=7c4dff&point=ff4081&area=true&area_color=7c4dff" width="95%" />
 
-<br/><br/>
-
-<!-- Trophy -->
-<img src="https://github-profile-trophy.vercel.app/?username=Omkarth&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10" width="90%" />
-
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 <div align="center">
 
-### 🤝 Let's Build Something Great Together
+### 🤝 Let's Build Something Secure Together
 
 <br/>
 
-<a href="https://omkar-portfolio-alpha.vercel.app/">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90_Check_Out_My_3D_Anti--Gravity_Portfolio-00e5ff?style=for-the-badge&logoColor=0a0a0f" />
+<a href="https://www.omkarthombre.com/">
+  <img src="https://img.shields.io/badge/%F0%9F%8C%90_Meet_my_3D_avatar_at_omkarthombre.com-00e5ff?style=for-the-badge&logoColor=0a0a0f" />
 </a>
 
 <br/><br/>
